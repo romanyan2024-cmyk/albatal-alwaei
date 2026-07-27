@@ -85,8 +85,8 @@ export default async function LessonPage({
       "🏃 أحب التحديات",
     ]
   }
+  answer={lesson.answer ?? 0}
 />
-
 
 
 <CompleteLessonButton lessonId={lesson.id} />
